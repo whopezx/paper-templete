@@ -23,3 +23,6 @@ Click **Manuscript Templates** will find template link (Word and LaTex).
  2. click **Authors**
  3. click **Manuscirpt Templates** -->
 If Microsoft Word users, click **Manuscript Templates** will find template link. If latex users, Scroll down to the bottom will find **Styles for TeX/LaTEX**, there is link for latex template.
+
+# [IOP science](https://publishingsupport.iopscience.iop.org/journals/electronic-structure/)
+Scroll down will find **Microsoft Word template** and **LaTex template** link.
